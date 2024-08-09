@@ -18,7 +18,8 @@
 ## Electrical Build Plan
 
 ### Power Supply Connections
-![(INDIVIDUAL)PowerSupplyConnections](https://github.com/user-attachments/assets/ce55f57e-6fcc-455d-932b-6ab5effb7544)
+![(INDIVIDUAL)PowerSupplyConnections (1)](https://github.com/user-attachments/assets/38deca2e-0046-472f-a374-aae22a9024f6)
+
 
 ### Servo calibration
 
