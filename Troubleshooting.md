@@ -4,7 +4,7 @@
 
 ### Problem
 
-### Areas Affected
+### Root Cause(s)
 
 ### Solution
 
@@ -12,6 +12,6 @@
 
 ### Problem
 
-### Areas Affected
+### Root Cause(s)
 
 ### Solution
