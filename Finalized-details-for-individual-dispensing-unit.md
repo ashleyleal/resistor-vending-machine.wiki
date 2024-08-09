@@ -29,5 +29,7 @@ Adjusting the positioning of the motors is not fun! Use [firmware/nano/servoCali
 ### Configuring Stepper Motor Driver
 Before using the DRV8825 stepper motor driver with your stepper motor, it's crucial to set the VREF, which determines the maximum current supplied to the motor. The simplest way to adjust VREF is by using a multimeter. You can attach an alligator clip to the screwdriver you’re using to turn the adjustment screw on the DRV8825. This setup allows you to measure the VREF directly while making the adjustment, ensuring accurate control of the current limit.
 
+> This driver overheats very very easily, make sure to use the provided heatsink.
+
 The VREF for the motor we are using (NEMA 17) is 0.6V (which was determined using the formula: 
 $V_{\text{REF}} = \frac{I_{\text{max}}}{2} = \frac{1.2}{2} = 0.6 \text{V}$
