@@ -18,8 +18,8 @@
 ## Electrical Build Plan
 
 ### Power Supply Connections
+Use crimp connectors and 16 gauge wires to make the following connections:
 ![(INDIVIDUAL)PowerSupplyConnections (1)](https://github.com/user-attachments/assets/38deca2e-0046-472f-a374-aae22a9024f6)
-Use crimp connectors and 16 gauge wires to make these connections.
 
 ### Servo calibration
 Before doing anything, please ensure that the servo motors actually rotate properly, and are in sync with each other when they rotate. Otherwise, the motors might not be able to cut the resistor tape properly. 
