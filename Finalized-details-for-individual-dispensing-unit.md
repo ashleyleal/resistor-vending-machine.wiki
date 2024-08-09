@@ -22,5 +22,8 @@
 
 
 ### Servo calibration
+Before doing anything, please ensure that the servo motors actually rotate properly, and are in sync with each other when they rotate. Otherwise, the motors might not be able to cut the resistor tape properly. 
+This part is not fun! Use [firmware/nano/servoCalibration.ino](https://github.com/ashleyleal/resistor-vending-machine/blob/master/firmware/nano/servoCalibration.ino) 
+> Do not use M2 Screws to attach servo motors to the blade holder, these screws are really easy to strip and make it hard to readjust the position of the motors once tightened. Instead, use the screws that came with the servo motor attachments.
 
 ### Configuring Stepper Motor Driver
