@@ -13,7 +13,7 @@
 
 ## Connections
 ![image](https://github.com/user-attachments/assets/83345883-c815-40cb-963b-8d4ce3e892c8)
-
+(units in mm)
 
 ## Electrical Build Plan
 
