@@ -17,3 +17,7 @@ The circuit is implemented as a shield for the Arduino Mega.
 ### Flowchart
 ![UIFlowchart drawio](https://github.com/user-attachments/assets/fe809d0e-07bf-4e7b-8614-018c69814988)
 [Alternate Link](https://drive.google.com/file/d/10kqOMLeVP0FvyFrOCCNXXmn1-oHxC4T8/view?usp=sharing)
+
+## LCD
+
+## Keypad
