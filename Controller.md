@@ -59,8 +59,8 @@ Wrote a sweep function to "sweep" through the text if it is too long to fit on t
 ### Timeout System
 When the user hasn't inputted anything in 5 minutes, the state resets back to idle. Any button press, even "invalid" ones can prevent timeout. The timeout period may be changed.
 
-
 ### SPI Communication
+The controller sends the resistor quantity to the dispensers via two bytes. First byte is higher order bits and second byte is lower order bits. I think I will change this to only one byte later on cause two bytes is very overkill 💀. SPI signals to Nanos can be tested using LEDFlash.ino on Nanos (with controller.ino on Mega)
 
 ## Mechanical
 
