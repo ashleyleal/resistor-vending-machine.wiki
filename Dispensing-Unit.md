@@ -27,7 +27,7 @@ Adjusting the positioning of the motors is not fun! Use [firmware/nano/servoCali
 > Do not use M2 Screws to attach servo motors to the blade holder, these screws are really easy to strip and make it hard to readjust the position of the motors once tightened. Instead, use the screws that came with the servo motor attachments.
 
 ### Configuring Stepper Motor Driver
-Before using the DRV8825 stepper motor driver with your stepper motor, it's crucial to set the VREF, which determines the maximum current supplied to the motor. The simplest way to adjust VREF is by using a multimeter. You can attach an alligator clip to the screwdriver you’re using to turn the adjustment screw on the DRV8825. This setup allows you to measure the VREF directly while making the adjustment, ensuring accurate control of the current limit.
+Before using the DRV8825 stepper motor driver with the stepper motor, it's crucial to set the VREF, which determines the maximum current supplied to the motor. The simplest way to adjust VREF is by using a multimeter. You can attach an alligator clip to the screwdriver you’re using to turn the adjustment screw on the DRV8825. This setup allows you to measure the VREF directly while making the adjustment, ensuring accurate control of the current limit.
 
 > This driver overheats very very easily, make sure to use the provided heatsink.
 
