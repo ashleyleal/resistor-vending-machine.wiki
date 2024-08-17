@@ -34,3 +34,4 @@ During development of UI, keys were not being registered despite best efforts to
 
 ### Solution(s)
 * Open up keypad, rip out trash solder pads and solder wires directly to the traces
+* Find some guy on youtube with the same keypad and steal his key mapping 😄 
