@@ -25,6 +25,9 @@ This will make debugging easier later on when there are a lot of wires.
 ![image](https://github.com/user-attachments/assets/fb1c87b3-9563-4586-9ee2-2c8d37160a99)
 [Alternate Link](https://docs.google.com/drawings/d/14RUsJIkmtzeV4UvrQMYJQhRkGmRPV_yoQ6Ng85b-HTI/edit?usp=sharing)
 
+### Onboard 
+![ControllerPeripherals](https://github.com/user-attachments/assets/c0bd0aeb-9136-4fcb-a9e1-9d8fe05227d4)
+
 ## Electrical Build Plan
 
 ## User Interface
