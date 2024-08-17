@@ -33,7 +33,7 @@ This will make debugging easier later on when there are a lot of wires.
 1. Connect shield to Arduino Mega
 2. Attach keypad and LCD (arrow side of ribbon connector facing away from USB)
 3. Connect 12V to VIN via barrel jack on Arduino Mega. Use male DC power jack to screw terminal connector with wires to connect it to the 12V terminal block 
-4. Connect dispenser SPI cables to SPI male headers on shield (pls follow color coding)
+4. Connect each dispenser SPI cables to SPI male headers on shield (pls follow [color coding](https://github.com/ashleyleal/resistor-vending-machine/wiki/Controller#color-coding))
 
 ## User Interface
 ### Flowchart
