@@ -48,6 +48,7 @@ Ideally attach the terminal blocks to a flat surface so they are constrained and
 ### LCD
 
 ### Keypad
+If you are wondering why this keypad looks so janky, see [here](https://github.com/ashleyleal/resistor-vending-machine/wiki/Troubleshooting#not-registering-keys-on-keypad.)
 
 ## Code
 
