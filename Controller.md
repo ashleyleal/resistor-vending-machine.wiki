@@ -37,4 +37,9 @@ The circuit is implemented as a shield for the Arduino Mega.
 Use 2"x2" lumber to build frame of vending machine, then attach laser cut 1/8" panels inside and outside for facade and internal support.
 
 Links:
+
 Wood: [2-inch x 2-inch x 8-ft SPF Premium 2Btr Grade Lumber](https://www.homedepot.ca/product/2-inch-x-2-inch-x-8-ft-spf-premium-2btr-grade-lumber/1000173732?rrec=true)
+
+Wood Screws:
+
+Support L brackets:
