@@ -11,7 +11,11 @@
 ## Blades Not Cutting Tape
 
 ### Problem
+One side (or both sides) of tape is not cut properly. Blades get stuck and servo motors stall.
 
 ### Root Cause(s)
+* **Lack of support on sides of tape**
+* Uneven rotating of servo motors
+* More torque required than servo can handle
 
 ### Solution
