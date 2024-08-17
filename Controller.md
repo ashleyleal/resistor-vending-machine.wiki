@@ -35,6 +35,12 @@ This will make debugging easier later on when there are a lot of wires.
 3. Connect 12V to VIN via barrel jack on Arduino Mega. Use male DC power jack to screw terminal connector with wires to connect it to the 12V terminal block 
 4. Connect each dispenser SPI cables to SPI male headers on shield (pls follow [color coding](https://github.com/ashleyleal/resistor-vending-machine/wiki/Controller#color-coding))
 
+### Power Supply Connections
+![PowerSupplyConnections](https://github.com/user-attachments/assets/c929afea-8e1b-4875-9702-2f3645e01275)
+
+
+
+
 ## User Interface
 ### Flowchart
 ![UIFlowchart drawio](https://github.com/user-attachments/assets/fe809d0e-07bf-4e7b-8614-018c69814988)
