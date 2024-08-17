@@ -40,6 +40,9 @@ Links:
 
 Wood: [2-inch x 2-inch x 8-ft SPF Premium 2Btr Grade Lumber](https://www.homedepot.ca/product/2-inch-x-2-inch-x-8-ft-spf-premium-2btr-grade-lumber/1000173732?rrec=true)
 
+Consider 1x2" wood as well: [1-inch x 2-inch x 8-ft SPF Premium 2Btr Grade Lumber
+](https://www.homedepot.ca/product/1-inch-x-2-inch-x-8-ft-spf-premium-2btr-grade-lumber/1000173739)
+
 Wood Screws:
 
 Support L brackets:
