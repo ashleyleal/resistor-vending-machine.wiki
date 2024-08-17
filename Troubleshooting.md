@@ -1,6 +1,6 @@
 > This page summarizes some of the issues encountered related to the electrical, mechanical, or firmware components of the project
 
-## Resistor Roll Skewing/Jamming
+## Resistor roll skewing/jamming
 
 ### Problem
 
@@ -11,7 +11,7 @@
 
 ### Solution(s)
 
-## Blades Not Cutting Tape
+## Blades not cutting tape
 
 ### Problem
 One side (or both sides) of tape is not cut properly. Blades get stuck and servo motors stall.
@@ -22,3 +22,15 @@ One side (or both sides) of tape is not cut properly. Blades get stuck and servo
 * More torque required than servo can handle
 
 ### Solution(s)
+
+## Not registering keys on keypad
+
+### Problem
+During development of UI, keys were not being registered despite best efforts to map them properly in the code and check connection using DMM.
+
+### Root Cause(s)
+* Cheap ass manufacturing 💀 solder pads detached from the PCB
+* Weird mapping (different from other previously tested keypad from the club room)
+
+### Solution(s)
+* Open up keypad, rip out trash solder pads and solder wires directly to the traces
