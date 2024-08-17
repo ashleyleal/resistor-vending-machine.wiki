@@ -14,3 +14,5 @@ The circuit is implemented as a shield for the Arduino Mega.
 ## Electrical Build Plan
 
 ## User Interface
+### Flowchart
+![UIFlowchart drawio](https://github.com/user-attachments/assets/fe809d0e-07bf-4e7b-8614-018c69814988)
