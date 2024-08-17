@@ -38,6 +38,7 @@ This will make debugging easier later on when there are a lot of wires.
 ### Power Supply Connections
 ![PowerSupplyConnections](https://github.com/user-attachments/assets/c929afea-8e1b-4875-9702-2f3645e01275)
 [Alternate Link](https://docs.google.com/drawings/d/1TB5w3HRfUyx0KtH2y7wi5C8mRHcRofU02KFzAybQS6w/edit?usp=sharing)
+Ideally attach the terminal blocks to a flat surface so they are constrained and there is less risk of a short
 
 ## User Interface
 ### Flowchart
