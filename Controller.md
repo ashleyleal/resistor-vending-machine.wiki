@@ -7,6 +7,10 @@
 ## Integration
 The circuit is implemented as a shield for the Arduino Mega.
 
+### SPI
+![image](https://github.com/user-attachments/assets/fb1c87b3-9563-4586-9ee2-2c8d37160a99)
+[Alternate Link](https://docs.google.com/drawings/d/14RUsJIkmtzeV4UvrQMYJQhRkGmRPV_yoQ6Ng85b-HTI/edit?usp=sharing)
+
 ## Electrical Build Plan
 
 ## User Interface
