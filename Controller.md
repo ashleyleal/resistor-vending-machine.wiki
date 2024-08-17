@@ -7,6 +7,18 @@
 ## Integration
 The circuit is implemented as a shield for the Arduino Mega.
 
+### Color Coding
+Please use this color coding for wires, push buttons, and LEDs (PLS)
+
+* Black: Reset buttons, ground wires
+* White: Controller
+* Red: Dispenser A
+* Blue: Dispenser B
+* Yellow: Dispenser C
+* Green: Dispenser D
+
+This will make debugging easier later on when there are a lot of wires.
+
 ### SPI
 ![image](https://github.com/user-attachments/assets/fb1c87b3-9563-4586-9ee2-2c8d37160a99)
 [Alternate Link](https://docs.google.com/drawings/d/14RUsJIkmtzeV4UvrQMYJQhRkGmRPV_yoQ6Ng85b-HTI/edit?usp=sharing)
