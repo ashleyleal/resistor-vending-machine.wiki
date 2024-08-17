@@ -10,6 +10,8 @@
 * Bent resistors get caught on edge of output lid
 
 ### Solution(s)
+* Align shaft collar properly, make sure its properly secured to the rod and rotates with it
+* Added sloping thing to output lid so it doesnt get stuck
 
 ## Blades not cutting tape
 
@@ -22,6 +24,8 @@ One side (or both sides) of tape is not cut properly. Blades get stuck and servo
 * More torque required than servo can handle
 
 ### Solution(s)
+* Change wall to have servo motors lower down
+* Change wall to have supports holding edge of resistor tape
 
 ## Not registering keys on keypad
 
