@@ -30,6 +30,9 @@ This will make debugging easier later on when there are a lot of wires.
 
 ## Electrical Build Plan
 
+1. Connect shield to Arduino Mega
+2. Connect 12V to VIN via barrel jack on Arduino Mega. Use male DC power jack to screw terminal connector with wires to connect it to the 12V terminal block 
+
 ## User Interface
 ### Flowchart
 ![UIFlowchart drawio](https://github.com/user-attachments/assets/fe809d0e-07bf-4e7b-8614-018c69814988)
