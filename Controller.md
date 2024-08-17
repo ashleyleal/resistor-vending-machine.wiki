@@ -19,7 +19,7 @@ Please use this color coding for wires, push buttons, and LEDs (PLS)
 * Yellow: Dispenser C
 * Green: Dispenser D
 
-This will make debugging easier later on when there are a lot of wires.
+This will make debugging easier later on when there are a lot of wires (especially for SPI).
 
 ### SPI
 ![image](https://github.com/user-attachments/assets/fb1c87b3-9563-4586-9ee2-2c8d37160a99)
@@ -55,7 +55,7 @@ If you are wondering why this keypad looks so janky, see [here](https://github.c
 ### Finite State Machine
 
 ### LCD Sweep
-Wrote a sweep function to "sweep" through the text if it is too long to fit on the display. This function is non-blocking so it doesn't affect key registering
+Wrote a sweep function to "sweep" through the text if it is too long to fit on the display. This function is non-blocking so it doesn't affect key registering (this is a double edged sword cos it makes it difficult to display transition messages)
 
 ### Timeout System
 When the user hasn't inputted anything in 5 minutes, the state resets back to idle. Any button press, even "invalid" ones can prevent timeout. The timeout period may be changed.
