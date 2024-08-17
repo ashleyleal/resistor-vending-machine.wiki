@@ -5,6 +5,7 @@
  ## Parts
 
 ## Integration
+The circuit is implemented as a shield for the Arduino Mega.
 
 ## Electrical Build Plan
 
