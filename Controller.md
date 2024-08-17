@@ -6,6 +6,8 @@
 
 ## Integration
 The circuit is implemented as a shield for the Arduino Mega.
+![IMG_7740](https://github.com/user-attachments/assets/0e5ac586-43aa-433d-bd85-efefaff05120)
+[Alternate Link](https://drive.google.com/file/d/1baM0h1a7gKt9opSZqQ0EY44bQpeh1koi/view?usp=sharing)
 
 ### Color Coding
 Please use this color coding for wires, push buttons, and LEDs (PLS)
