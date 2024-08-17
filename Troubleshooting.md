@@ -26,7 +26,7 @@ One side (or both sides) of tape is not cut properly. Blades get stuck and servo
 ## Not registering keys on keypad
 
 ### Problem
-During development of UI, keys were not being registered despite best efforts to map them properly in the code and check connection using DMM.
+During development of UI, keys were not being registered despite best efforts to map them properly in the code and check connections using DMM.
 
 ### Root Cause(s)
 * Cheap ass manufacturing 💀 solder pads detached from the PCB
