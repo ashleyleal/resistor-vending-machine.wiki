@@ -33,3 +33,5 @@ Before using the DRV8825 stepper motor driver with the stepper motor, it's cruci
 
 The VREF for the motor we are using (NEMA 17) is 0.6V (which was determined using the formula: 
 $V_{\text{REF}} = \frac{I_{\text{max}}}{2} = \frac{1.2}{2} = 0.6 \text{V}$
+
+## Hardcoded Dispensing Unit perfboard
