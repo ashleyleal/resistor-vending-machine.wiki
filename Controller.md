@@ -54,8 +54,11 @@ Ideally attach the terminal blocks to a flat surface so they are constrained and
 ### Finite State Machine
 
 ### LCD Sweep
+Wrote a sweep function to "sweep" through the text if it is too long to fit on the display. This function is non-blocking so it doesn't affect key registering
 
 ### Timeout System
+When the user hasn't inputted anything in 5 minutes, the state resets back to idle. Any button press, even "invalid" ones can prevent timeout. The timeout period may be changed.
+
 
 ### SPI Communication
 
