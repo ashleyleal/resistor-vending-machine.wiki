@@ -6,6 +6,7 @@
 
 ### Root Cause(s)
 * Shaft collars are not aligned properly and cause roll to not move in a straight line
+* Shaft collars are not attached to the rod properly and do not rotate with the rest of the mechanism
 * Bent resistors get caught on edge of output lid
 
 ### Solution(s)
