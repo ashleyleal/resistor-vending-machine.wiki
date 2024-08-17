@@ -5,8 +5,10 @@
 ### Problem
 
 ### Root Cause(s)
+* Shaft collars are not aligned properly and cause roll to not move in a straight line
+* Bent resistors get caught on edge of output lid
 
-### Solution
+### Solution(s)
 
 ## Blades Not Cutting Tape
 
@@ -18,4 +20,4 @@ One side (or both sides) of tape is not cut properly. Blades get stuck and servo
 * Uneven rotating of servo motors
 * More torque required than servo can handle
 
-### Solution
+### Solution(s)
