@@ -5,7 +5,7 @@
 ![HardcodedDispenser (1)](https://github.com/user-attachments/assets/0b3a3bb6-d9fa-4a34-83dc-4efaffb32514)
 [Alternate Link](https://docs.google.com/drawings/d/1TjgW14faTTWHNVXI-7qfxGYfg3Wzy-PocOJlE5yofxc/edit?usp=sharing)\\
 
-Use this perfboard with [hardcodedHardcodedDispenser.ino](https://github.com/ashleyleal/resistor-vending-machine/blob/master/firmware/nano/hardcodedHardcodedDispenser.ino) (activated by push button) or [dispenser.ino](https://github.com/ashleyleal/resistor-vending-machine/blob/master/firmware/nano/dispenser.ino) (for SPI capabilities) or [LEDFlash.ino](https://github.com/ashleyleal/resistor-vending-machine/blob/master/firmware/nano/LEDFlash.ino) (for SPI only)
+Use this perfboard with [hardcodedHardcodedDispenser.ino](https://github.com/ashleyleal/resistor-vending-machine/blob/master/firmware/nano/hardcodedHardcodedDispenser.ino) (activated by push button) or [dispenser.ino](https://github.com/ashleyleal/resistor-vending-machine/blob/master/firmware/nano/dispenser.ino) (for SPI capabilities) or [LEDFlash.ino](https://github.com/ashleyleal/resistor-vending-machine/blob/master/firmware/nano/LEDFlash.ino) (for SPI only; only LED)
 
 ## Parts
 
