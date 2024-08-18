@@ -1,6 +1,9 @@
 ## Schematic
 ![DispenserSchematic](https://github.com/user-attachments/assets/c9350f2e-c654-4468-a300-650385e4173b)
 
+## Hardcoded Dispensing Unit perfboard
+![HardcodedDispenser (1)](https://github.com/user-attachments/assets/0b3a3bb6-d9fa-4a34-83dc-4efaffb32514)
+[Alternate Link](https://docs.google.com/drawings/d/1TjgW14faTTWHNVXI-7qfxGYfg3Wzy-PocOJlE5yofxc/edit?usp=sharing)
 
 ## Parts
 
@@ -34,4 +37,3 @@ Before using the DRV8825 stepper motor driver with the stepper motor, it's cruci
 The VREF for the motor we are using (NEMA 17) is 0.6V (which was determined using the formula: 
 $V_{\text{REF}} = \frac{I_{\text{max}}}{2} = \frac{1.2}{2} = 0.6 \text{V}$
 
-## Hardcoded Dispensing Unit perfboard
