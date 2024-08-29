@@ -39,3 +39,14 @@ During development of UI, keys were not being registered despite best efforts to
 ### Solution(s)
 * Open up keypad, rip out trash solder pads and solder wires directly to the traces
 * Find some guy on youtube with the same keypad and steal his key mapping 😄 
+
+## Controller MCU constantly browning out
+After attaching the controller MCU to the assembly, there is weird behaviour with the arduino mega constantly resetting; onboard LED is in unstable flashing state.
+
+### Ideas/possible solutions
+* Check with oscilloscope to see if brownout is actually happening
+* Replace arduino 
+* Power arduino mega via different power source
+* Power arduino mega by 5V instead of 12V barrel jack
+* See if regulator is heating up
+* 
