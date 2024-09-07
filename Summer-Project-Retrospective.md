@@ -5,8 +5,16 @@ The intended final product for the Resistor Vending Machine project was a multid
 By the end of the summer, most of the functionalities for the Resistor Vending Machine were successfully implemented, including functioning individual dispensing units and a working user interface. However, due to limited time for integration and testing as the project timeline neared completion, SPI integration remains incomplete, meaning the dispensers can only be controlled individually, separate from the user interface (LCD and keypad). Additionally, the calibration of the individual dispensing units was somewhat incomplete and inconsistent, affecting the overall effectiveness of the system.
 
 ## What worked well?
+* **Extensive documentation**
+* **Modular design**
+* **Development of tech team associate skills**
+* **Strong collaboration**
+* **Effective testing system**
 
 ## What can be improved?
+* **Budget Management**
+* **Resource Allocation**
+* **Contingency planning**
 
 ## Lessons Moving Forward
 
