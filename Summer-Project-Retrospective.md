@@ -1,5 +1,13 @@
-## Successes and Achievements
-## Areas for Improvement
-## Challenges Faced and Overcome
+## What was the initial goal?
+The intended final product for the Resistor Vending Machine project was a multidispenser vending machine designed specifically to distribute resistors. This machine would serve several purposes: promoting IEEE at club fairs, facilitating quick and easy resistor distribution during IEEE hackathons (such as NewHacks and MakeUofT), and supporting electronics-related workshops.
+
+## What was the outcome?
+By the end of the summer, most of the functionalities for the Resistor Vending Machine were successfully implemented, including functioning individual dispensing units and a working user interface. However, due to limited time for integration and testing as the project timeline neared completion, SPI integration remains incomplete, meaning the dispensers can only be controlled individually, separate from the user interface (LCD and keypad). Additionally, the calibration of the individual dispensing units was somewhat incomplete and inconsistent, affecting the overall effectiveness of the system.
+
+## What worked well?
+
+## What can be improved?
+
 ## Lessons Moving Forward
+
 ## Next Steps
