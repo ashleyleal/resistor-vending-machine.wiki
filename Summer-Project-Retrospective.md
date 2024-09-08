@@ -13,11 +13,11 @@ By the end of the summer, most of the functionalities for the Resistor Vending M
 
 ## What can be improved?
 * **Budget Management**
-** Procedures for cost overruns, including stopping project work regardless of significance of project
+  * Procedures for cost overruns, including stopping project work regardless of significance of project
 * **Resource Allocation**
-** Better understanding of what is available AND working in the club room
+  * Better understanding of what is available AND working in the club room
 * **Contingency planning**
-** Define clear points/meetings required when project resources thin out, regardless of significance of project
+  * Define clear points/meetings required when project resources thin out, regardless of significance of project
 
 ## Lessons Moving Forward
 
